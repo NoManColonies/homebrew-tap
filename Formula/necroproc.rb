@@ -9,12 +9,12 @@ class Necroproc < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/NoManColonies/necroproc/releases/download/0.7/necroproc-0.7-aarch64-apple-darwin.tar.gz"
-      sha256 "0ee837558bb66def225eaff4d792b6b5f56da43b69df48ab14d9781dcff0c2ca"
+      url "https://github.com/NoManColonies/necroproc/releases/download/0.7.1/necroproc-0.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "50df35d819f41284a2f4a572809a9ed886ccac9ccc961c579b6c05562b7e9658"
     end
     on_intel do
-      url "https://github.com/NoManColonies/necroproc/releases/download/0.7/necroproc-0.7-x86_64-apple-darwin.tar.gz"
-      sha256 "fad96bdc8651d343f4ff63bbeca9932094a6cb4c239045f28d0ee2c5af650abb"
+      url "https://github.com/NoManColonies/necroproc/releases/download/0.7.1/necroproc-0.7.1-x86_64-apple-darwin.tar.gz"
+      sha256 "c6f93f0fc46f760096fd681b1a89c81d3c5216983e6c5f0b94b9a2d6978b37f4"
     end
   end
 
@@ -24,6 +24,6 @@ class Necroproc < Formula
   end
 
   test do
-    assert_equal "necroproc 0.7.0", shell_output("#{bin}/necroproc --version").strip
+    assert_equal "necroproc 0.7.1", shell_output("#{bin}/necroproc --version").strip
   end
 end
